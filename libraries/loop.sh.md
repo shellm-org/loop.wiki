@@ -15,23 +15,23 @@ Here is an example of usage in a script:
     source $(shellm-core-path)
     shellm-source shellm/loop
 
-    loop init &#34;script.loop&#34;
+    loop init "script.loop"
 
     i=0
     while true; do
 
-      loop control &#34;script.loop&#34;
+      loop control "script.loop"
 
-      echo &#34;$i&#34;
+      echo "$i"
       (( i++ ))
       sleep 1
     done
 
 And the commands used in another shell to control the execution of &#34;my-loop&#34;:
 
-    $ loop pause &#34;script.loop&#34;
-    $ loop resume &#34;script.loop&#34;
-    $ loop stop &#34;script.loop&#34;
+    $ loop pause "script.loop"
+    $ loop resume "script.loop"
+    $ loop stop "script.loop"
 
 This execution control mechanism can even allow to control several loops and inner loops
 (nested loops) at the same time, or make different scripts dependents on each other.
