@@ -1,5 +1,5 @@
-## Name
-**loop** - Control the flow of your loops (pause/resume/etc.).
+## loop
+Control the flow of your loops (pause/resume/etc.).
 
 - [Usage](#usage)
 - [Options](#options)
