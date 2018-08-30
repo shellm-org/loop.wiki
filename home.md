@@ -3,5 +3,5 @@
 ## Scripts
 - [loop](loop)
 
-## Library
+## Libraries
 - [loop.sh](loop.sh)
