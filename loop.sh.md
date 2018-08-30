@@ -1,5 +1,5 @@
-## Name
-**loop.sh** - Control the loops within your scripts (pause/stop them).
+## loop.sh
+Control the loops within your scripts (pause/stop them).
 
 - [Description](#description)
 - [Examples](#examples)
@@ -15,7 +15,7 @@ This execution control mechanism can even allow to control several loops and inn
 
 ## Examples
 - **In a script:**
-  ```bash
+```bash
   #!/bin/bash
   source $(shellm-core-path)
   shellm-source shellm/loop
@@ -31,10 +31,11 @@ This execution control mechanism can even allow to control several loops and inn
     (( i++ ))
     sleep 1
   done
-  ```
+```
+
 - **Then, from another terminal:**
-  ```console
+```console
   $ loop pause "script.loop"
   $ loop resume "script.loop"
   $ loop stop "script.loop"
-  ```
+```
