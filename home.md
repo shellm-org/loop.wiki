@@ -1,7 +1,7 @@
 # Welcome to the loop wiki!
 
 ## Scripts
-- [loop](Scripts/loop)
+- [loop](loop)
 
 ## Library
-- [loop.sh](Library/loop.sh)
+- [loop.sh](loop.sh)
