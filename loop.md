@@ -10,3 +10,7 @@ Control the flow of your loops (pause/resume/etc.).
 ## Options
 - **`-h`**, **`--help`**:
   Print this help and exit.
+
+
+---
+*Wiki page generated with [shellman](https://github.com/pawamoy/shellman).*

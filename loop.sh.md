@@ -10,6 +10,7 @@ The loop.sh library provides functions to control loops within shells scripts.
 When used, it allows to control the execution of already running loops from whatever
 location or terminal. It is therefore possible to pause a script from another terminal
 without hitting Control-Z in the shell process running the script.
+
 This execution control mechanism can even allow to control several loops and inner loops
 (nested loops) at the same time, or make different scripts dependents on each other.
 
@@ -26,10 +27,10 @@ Check if the loop is alive (exists and not paused).
 
 ---
 ### `loop_control <NAME>`
-Wait as long as the loop is paused, break when it's dead, continue otherwise.
+Wait as long as the loop is paused, return 1 when it's dead.
 
-You must use this function in a loop in order for the break keyword
-to have effect. This function is a shortcut for:
+Use this function like this: `loop_control $NAME || break`
+This function is a shortcut for:
   if loop_paused $NAME; then
     loop_wait $NAME
   elif loop_dead $NAME; then
@@ -129,6 +130,7 @@ Wait as long as a loop is paused.
 Main wrapper function accepting subcommands.
 
 COMMAND can be the following:
+
   - `alive`: return True if the loop is alive, False otherwise.
   - `control`: shortcut for loop paused? wait. loop dead? break.
   - `dead`: return True if the loop is dead, False otherwise.
@@ -156,10 +158,14 @@ COMMAND can be the following:
   #!/bin/bash
   source $(shellm-core-path)
   shellm-source shellm/loop
+
   loop init "script.loop"
+
   i=0
   while true; do
-    loop control "script.loop"
+
+    loop control "script.loop" || break
+
     echo "$i"
     (( i++ ))
     sleep 1
