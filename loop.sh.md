@@ -126,6 +126,11 @@ Wait as long as a loop is paused.
 - **`NAME`**: The name of the loop to wait.
 
 ---
+### `loop_list`
+List the currently existing loops.
+
+
+---
 ### `loop <COMMAND> <NAME>`
 Main wrapper function accepting subcommands.
 
